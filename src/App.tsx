@@ -266,7 +266,7 @@ type ResponsiveSceneProps = {
   isMobile: boolean;
 };
 function ResponsiveScene({ isMobile }: ResponsiveSceneProps) {
-  const textGroupPos = isMobile ? [0, 1.8, 0] : [-3, 0, 0];
+  const textGroupPos = isMobile ? [0, 1.4, 0] : [-3, 0, 0];
   const modelPos = isMobile ? [0, -3, 0] : [3, -2, 0];
   const modelScale = isMobile ? 0.45 : 0.6;
   const rotateScale = isMobile ? -5 : -4;
